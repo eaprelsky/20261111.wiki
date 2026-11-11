@@ -5,6 +5,7 @@
 Я могу сделать текст **полужирным**. Могу я сделать и _курсив_. Одновременно _**тоже можно**_.
 
 [Это текст ссылки](https://ya.ru)
+![Какое-то описание изображения](https://img.magnific.com/premium-vector/browser-icon_1134231-24589.jpg?semt=ais_hybrid&w=740)
 
 
 Welcome to the 20261111 wiki!
